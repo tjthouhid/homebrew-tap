@@ -2,8 +2,7 @@ cask "lokstack" do
   version "1.6.0"
   sha256 "07de5c935f73abc2280ba484eb45fe10f138fe78fb380fbaa96dbd676491abbe"
 
-  url "https://github.com/tjthouhid/lokstack-app/releases/download/v#{version}/Lokstack-#{version}.dmg",
-      verified: "github.com/tjthouhid/lokstack-app/"
+  url "https://github.com/tjthouhid/lokstack-app/releases/download/v#{version}/Lokstack-#{version}.dmg"
   name "Lokstack"
   desc "See and control every local dev project: processes, ports, databases, Docker"
   homepage "https://lokstack.app/"
