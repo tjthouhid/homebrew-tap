@@ -1,6 +1,6 @@
 cask "lokstack" do
-  version "1.6.1"
-  sha256 "46e56416cd59e1c51c193c89f1d330dd6d32da1bf1f5a5a85c6200ba030744da"
+  version "1.7.0"
+  sha256 "84f662c1c76bb8ec1feae537a13fae24306a9a11be7f7d7c5f28ea8ae2734f9e"
 
   url "https://github.com/tjthouhid/lokstack-app/releases/download/v#{version}/Lokstack-#{version}.dmg"
   name "Lokstack"
